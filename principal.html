@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Navbar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <div class="d-flex my-3 gap-2 justify-content-center">
+    <div class="card" style="width: 18rem;">
+      <img
+        src="data:image/jpeg;base64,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"
+        width="300px" height="300px" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Camisas</h5>
+        <p class="card-text">60.000</p>
+        <p>Producto #1</p>
+        <p class="card-text">venta de ropa</p>
+        <a href="camisa.html" class="btn btn-primary">Comprar</a>
+      </div>
+    </div>
+    <div class="card" style="width: 18rem;">
+      <img src="https://gatherz.com.co/cdn/shop/products/1682501920262c715907896bb0f6cf9387e22981a2.jpg?v=1683040364"
+        alt="">
+      <div class="card-body">
+        <h5 class="card-title">pantalones</h5>
+        <p class="card-text">80.000</p>
+        <p>producto #2</p>
+        <p class="card-text">venta de ropa</p>
+        <a href="pantalones.html" class="btn btn-primary">Comprar</a>
+      </div>
+    </div>
+    <div class="card" style="width: 18rem;">
+      <img
+        src="data:image/jpeg;base64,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"
+        alt="">
+      <div class="card-body">
+        <h5 class="card-title">Chaquetas</h5>
+      <p class="card-text">70.000</p> 
+      <p>Producto #3</p>
+        <p class="card-text">venta de ropa</p> 
+    
+        <a href="chaquetas.html" class="btn btn-primary">Comprar</a>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center text-lg-start bg-body-tertiary text-muted">
+    <!-- Section: Social media -->
+    <section class="d-flex justify-content-center justify-content-lg-between p-4 border-bottom">
+      <!-- Left -->
+
+      <!-- Left -->
+
+      <!-- Right -->
+      <div>
+        <a href="" class="me-4 text-reset">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+          <i class="fab fa-google"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="" class="me-4 text-reset">
+          <i class="fab fa-github"></i>
+        </a>
+      </div>
+      <!-- Right -->
+    </section>
+    <!-- Section: Social media -->
+
+    <!-- Section: Links  -->
+    <section class="">
+      <div class="container text-center text-md-start mt-5">
+        <!-- Grid row -->
+        <div class="row mt-3">
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!-- Content -->
+            <h6 class="text-uppercase fw-bold mb-4">
+              <i class="fas fa-gem me-3"></i>Moda Magnética 
+            </h6>
+            <p>
+            Acá puedes encontrar variedad en ropa ,tanto para hombre como para mujer,ropa que se acomode a tu estilo,ropa original,de buena calidad y linda 
+            </p>
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column -->
+          <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">
+              Productos
+            </h6>
+            <p>
+              <a href="#!" class="text-reset">Camisas</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset">Pantalones</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset">Chaquetas </a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset"></a>
+            </p>
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">
+              Enlaces 
+            </h6>
+            <p>
+              <a href="#!" class="text-reset">Precios</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset">Configuración</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset">Pedidos</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset">Ayuda</a>
+            </p>
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column -->
+          <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">Contactos</h6>
+            <p><i class="fas fa-home me-3"></i> Caldas,Manizales</p>
+            <p>
+              <i class="fas fa-envelope me-3"></i>
+              info@example.com
+            </p>
+            <p><i class="fas fa-phone me-3"></i> + 320 084 8432 </p>
+            <p><i class="fas fa-print me-3"></i> + 310 835 8327</p>
+          </div>
+          <!-- Grid column -->
+        </div>
+        <!-- Grid row -->
+      </div>
+    </section>
+    <!-- Section: Links  -->
+
+    <!-- Copyright -->
+    <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+      © 2021 Copyright:
+      <a class="text-reset fw-bold" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+    </div>
+    <!-- Copyright -->
+  </footer>
+  <!-- Footer -->
+</body>
+
+</html>
